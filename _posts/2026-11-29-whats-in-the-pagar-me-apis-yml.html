@@ -1,0 +1,130 @@
+---
+layout: post
+title: "What is in the Pagar.me apis.yml"
+date: 2026-11-29
+tags:
+  - providers
+  - kin-score
+image: /images/whats-in-the-pagar-me-apis-yml.png
+provider: pagar-me
+---
+
+<p><a href="https://apis.io/providers/pagar-me/"><img src="https://apis.io/badge/pagar-me/card.svg" alt="Pagar.me on APIs.io — Kin Score by API Evangelist" height="40" style="height:40px;width:auto;max-width:100%"></a></p>
+
+<p><a href="https://apis.io/providers/pagar-me/">Pagar.me</a> is profiled on APIs.io from a single APIs.json file, <a href="https://github.com/api-evangelist/pagar-me/blob/main/apis.yml"><code>apis.yml</code></a>. Pagar.me is the API-first online payments platform from Stone Co., one of Brazil&#x27;s largest financial technology companies. The file indexes <strong>30 APIs</strong> and <strong>53 common properties</strong>. 67 Kin Score checks read this file, and it earns <strong>104.2 of their 261 points</strong>. Pagar.me scored <strong>55.8</strong> (strong) on 2026-11-29; the badge above is live and shows the current score.</p>
+
+<h3>What the file contains</h3>
+<ul>
+  <li><strong>20 tags</strong>: Payments, Financial Services, Fintech, Brazil, Latin America, Stone Co, Pix, Boleto, Credit Cards, Marketplace, Split Payments, Subscription…</li>
+  <li><strong>Specification version:</strong> 0.23</li>
+  <li><strong>Created:</strong> 2026-05-25</li>
+  <li><strong>Modified:</strong> 2026-05-25</li>
+  <li><strong>Maintainers:</strong> 1 listed</li>
+</ul>
+<p><strong>Common properties</strong> (36 types) apply across every API in the file:</p>
+<p>AgenticAccess · <a href="https://docs.pagar.me/reference">APIReference</a> · Authentication · <a href="https://pagar.me/blog">Blog</a> · CapabilityMap · Conformance · <a href="https://id.pagar.me/signin">Console</a> · DataModel · <a href="https://docs.pagar.me">Documentation</a> · DomainSecurity · ErrorCatalog · Features · FinOps · <a href="https://docs.pagar.me/reference/getting-started-with-your-api">GettingStarted</a> · <a href="https://github.com/pagarme">GitHubOrganization</a> · Hosts · <a href="https://github.com/pagarme/woocommerce">Integrations</a> · JSONLD · <a href="https://www.linkedin.com/company/pagarme">LinkedIn</a> · LLMsTxt · Packages · Plans · <a href="https://pagar.me">Portal</a> · <a href="https://www.pagar.me/ofertas">Pricing</a> · <a href="https://docs.pagar.me/reference/rate-limit">RateLimits</a> · <a href="https://github.com/pagarme/pagarme-nodejs-sdk">SDKs</a> · <a href="https://www.pagar.me/ofertas">Signup</a> · Solutions · Spectral · <a href="https://status.pagar.me/">StatusPage</a> · <a href="https://pagarme.helpjuice.com/">Support</a> · UseCases · Vendors · Vocabulary · <a href="https://pagar.me">Website</a> · WellKnown</p>
+<p><strong>APIs</strong> (30), the first 12:</p>
+<ul>
+  <li><a href="https://apis.io/apis/pagar-me/pagarme-orders-api/">Pagar.me Orders API</a> — APIReference, Documentation</li>
+  <li><a href="https://apis.io/apis/pagar-me/pagarme-charges-api/">Pagar.me Charges API</a> — APIReference, Documentation</li>
+  <li><a href="https://apis.io/apis/pagar-me/pagarme-customers-api/">Pagar.me Customers API</a> — APIReference, Documentation</li>
+  <li><a href="https://apis.io/apis/pagar-me/pagarme-cards-api/">Pagar.me Cards API</a> — APIReference, Documentation</li>
+  <li><a href="https://apis.io/apis/pagar-me/pagarme-plans-api/">Pagar.me Plans API</a> — APIReference, Documentation</li>
+  <li><a href="https://apis.io/apis/pagar-me/pagarme-subscriptions-api/">Pagar.me Subscriptions API</a> — APIReference, Documentation</li>
+  <li><a href="https://apis.io/apis/pagar-me/pagarme-recipients-api/">Pagar.me Recipients API</a> — APIReference, Documentation</li>
+  <li><a href="https://apis.io/apis/pagar-me/pagarme-transfers-api/">Pagar.me Transfers API</a> — APIReference, Documentation</li>
+  <li><a href="https://apis.io/apis/pagar-me/pagarme-balance-operations-api/">Pagar.me Balance Operations API</a> — APIReference, Documentation</li>
+  <li><a href="https://apis.io/apis/pagar-me/pagarme-receivables-api/">Pagar.me Receivables API</a> — APIReference, Documentation</li>
+  <li><a href="https://apis.io/apis/pagar-me/pagarme-anticipation-api/">Pagar.me Anticipation API</a> — APIReference, Documentation</li>
+  <li><a href="https://apis.io/apis/pagar-me/pagarme-settlements-api/">Pagar.me Settlements API</a> — APIReference, Documentation</li>
+</ul>
+
+<h3>How the file drives the Kin Score</h3>
+<p>67 checks in rubric 0.30.0 read this file. 24 are earned, 1 partly, and 42 are not.</p>
+<table class="table">
+  <thead><tr><th>Check</th><th>Points</th><th>What it reads</th></tr></thead>
+  <tbody>
+    <tr><th colspan="3">Discoverability — 37 of 43 points</th></tr>
+    <tr><td>Publishes an apis.yml index</td><td>10 / 10</td><td><code>source_filename == &quot;apis.yml&quot;</code></td></tr>
+    <tr><td>Base URL on every API</td><td>5 / 5</td><td><code>every api has baseURL and no baseURL contains &quot;localhost&quot;</code></td></tr>
+    <tr><td>Human URL on every API</td><td>5 / 5</td><td><code>every api has humanURL</code></td></tr>
+    <tr><td>Substantive description</td><td>5 / 5</td><td><code>len(description) &gt;= 200</code></td></tr>
+    <tr><td>Tagged for discovery</td><td>5 / 5</td><td><code>len(tags) &gt;= 5</code></td></tr>
+    <tr><td>Named maintainer</td><td>3 / 3</td><td><code>maintainers[0].email is set</code></td></tr>
+    <tr><td>Created and modified dates</td><td>2 / 2</td><td><code>created and modified both ISO dates</code></td></tr>
+    <tr><td>Provider image</td><td>2 / 2</td><td><code>image is set</code></td></tr>
+    <tr><th colspan="3">Contract governance — 1.2 of 5 points</th></tr>
+    <tr><td>Publishes a vocabulary</td><td>1.2 / 5</td><td><code>common[].type includes &quot;Vocabulary&quot;</code></td></tr>
+    <tr><th colspan="3">Operational transparency — 8 of 28 points</th></tr>
+    <tr><td>Status page</td><td>6 / 6</td><td><code>common[].type includes &quot;StatusPage&quot;</code></td></tr>
+    <tr><td>GitHub organization</td><td>2 / 2</td><td><code>common[].type includes &quot;GitHubOrganization&quot; or &quot;GitHubRepository&quot; (alias-aware)</code></td></tr>
+    <tr><th colspan="3">Developer ergonomics — 34 of 42 points</th></tr>
+    <tr><td>Authentication documented</td><td>5 / 5</td><td><code>common[].type includes &quot;Authentication&quot;</code></td></tr>
+    <tr><td>Getting started guide</td><td>5 / 5</td><td><code>common[].type includes &quot;GettingStarted&quot; or &quot;Quickstart&quot;</code></td></tr>
+    <tr><td>Developer portal</td><td>4 / 4</td><td><code>common[].type includes &quot;DeveloperPortal&quot; (alias-aware)</code></td></tr>
+    <tr><td>Documentation</td><td>4 / 4</td><td><code>common[].type includes &quot;Documentation&quot;</code></td></tr>
+    <tr><td>Three or more SDKs</td><td>4 / 4</td><td><code>count(common[].type == &quot;SDK&quot; alias-aware) &gt;= 3</code></td></tr>
+    <tr><td>API reference</td><td>3 / 3</td><td><code>common[].type includes &quot;APIReference&quot; (alias-aware)</code></td></tr>
+    <tr><td>At least one SDK</td><td>3 / 3</td><td><code>count(common[].type == &quot;SDK&quot; alias-aware) &gt;= 1</code></td></tr>
+    <tr><td>Console or sandbox</td><td>3 / 3</td><td><code>common[].type includes &quot;Console&quot; or &quot;Sandbox&quot; or &quot;Playground&quot;</code></td></tr>
+    <tr><td>Support channel</td><td>2 / 2</td><td><code>common[].type includes &quot;Support&quot; or &quot;HelpCenter&quot; or &quot;Community&quot;</code></td></tr>
+    <tr><td>Blog</td><td>1 / 1</td><td><code>common[].type includes &quot;Blog&quot;</code></td></tr>
+    <tr><th colspan="3">Access clarity — 5 of 28 points</th></tr>
+    <tr><td>Self-service sign-up</td><td>5 / 5</td><td><code>common[].type includes &quot;SignUp&quot; or &quot;Login&quot;</code></td></tr>
+    <tr><th colspan="3">Regulatory — 11 of 94 points</th></tr>
+    <tr><td>Authentication model documented</td><td>6 / 6</td><td><code>common[].type includes &quot;Authentication&quot; or &quot;OpenIDConnect&quot;</code></td></tr>
+    <tr><td>Data-standard conformance</td><td>5 / 5</td><td><code>implements a recognized data standard — common[].type includes &quot;Standard&quot;/&quot;Conformance&quot;, or a Vocabulary/JSON-LD context is published</code></td></tr>
+    <tr><th colspan="3">Agent readiness — 8 of 17 points</th></tr>
+    <tr><td>Stable Error Semantics</td><td>8 / 8</td><td><code>OpenAPI $refs a shared error schema across 4xx/5xx responses (verified), else common[].type includes ErrorCatalog / ErrorCodes / DeclineCodes</code></td></tr>
+  </tbody>
+</table>
+<h3>What the file does not say yet</h3>
+<p>156.8 more points depend on entries this file does not have. A missing pointer means the file does not link to it. It does not mean Pagar.me has not published it.</p>
+<ul>
+  <li><strong>Consent-scoped authorization</strong> (10 pts) — <code>common[].type includes &quot;OAuthScopes&quot; OR a scopes artifact is present</code></li>
+  <li><strong>Idempotency</strong> (9 pts) — <code>OpenAPI mutating operations declare an idempotency key — a header, a request-body property, or a named de-duplication token whose own description says so (verified); else common[].type matches /idempoten/i (documented)</code></li>
+  <li><strong>Change log</strong> (6 pts) — <code>common[].type includes &quot;ChangeLog&quot; (alias-aware)</code></li>
+  <li><strong>Security posture published</strong> (6 pts) — <code>common[].type includes &quot;Security&quot; or &quot;DomainSecurity&quot;</code></li>
+  <li><strong>Vulnerability disclosure program</strong> (6 pts) — <code>common[].type includes &quot;VulnerabilityDisclosure&quot;</code></li>
+  <li><strong>Compliance / certification disclosure</strong> (5 pts) — <code>common[].type includes &quot;Compliance&quot; or &quot;TrustCenter&quot; or &quot;Trust&quot;</code></li>
+  <li><strong>Accessibility conformance report</strong> (4 pts) — <code>common[].type includes &quot;AccessibilityConformance&quot;</code></li>
+  <li><strong>Age assurance</strong> (4 pts) — <code>common[].type includes &quot;AgeAssurance&quot;</code></li>
+  <li><strong>Data residency statement</strong> (4 pts) — <code>common[].type includes &quot;DataResidency&quot;</code></li>
+  <li><strong>Data-subject request route</strong> (4 pts) — <code>common[].type includes &quot;DataSubjectRequest&quot;</code></li>
+  <li><strong>Declared support lifetime</strong> (4 pts) — <code>common[].type includes &quot;SupportLifetime&quot;</code></li>
+  <li><strong>Exit assistance / switching terms</strong> (4 pts) — <code>common[].type includes &quot;ExitAssistance&quot;</code></li>
+  <li><strong>Global Privacy Control honoured</strong> (4 pts) — <code>common[].type includes &quot;GlobalPrivacyControl&quot;</code></li>
+  <li><strong>Incident notification commitment</strong> (4 pts) — <code>common[].type includes &quot;IncidentNotification&quot;</code></li>
+  <li><strong>Notice-and-action mechanism</strong> (4 pts) — <code>common[].type includes &quot;NoticeAndAction&quot;</code></li>
+  <li><strong>Privacy policy</strong> (4 pts) — <code>common[].type includes &quot;PrivacyPolicy&quot; (alias-aware)</code></li>
+  <li><strong>Privacy policy (data handling)</strong> (4 pts) — <code>common[].type includes &quot;PrivacyPolicy&quot;</code></li>
+  <li><strong>Published example corpus</strong> (4 pts) — <code>common[].type includes &quot;Examples&quot; (alias-aware: CodeExamples, Samples, CodeSamples, Demos)</code></li>
+  <li><strong>Security disclosure</strong> (4 pts) — <code>common[].type includes &quot;Security&quot; (alias-aware)</code></li>
+  <li><strong>Self-hosts the APIs.json index</strong> (4 pts) — <code>an APIs.json index is served from the provider&#x27;s own host: a parsing document at /apis.json or /.well-known/apis.json, probe-verified behind a negative control (0.29.0, roadmap#1172)</code></li>
+  <li><strong>Software bill of materials</strong> (4 pts) — <code>common[].type includes &quot;SBOM&quot;</code></li>
+  <li><strong>Subprocessor list</strong> (4 pts) — <code>common[].type includes &quot;Subprocessors&quot;</code></li>
+  <li><strong>Terms of service</strong> (4 pts) — <code>common[].type includes &quot;TermsOfService&quot; (alias-aware)</code></li>
+  <li><strong>Terms of service (legal basis)</strong> (4 pts) — <code>common[].type includes &quot;TermsOfService&quot;</code></li>
+  <li><strong>Transparency report</strong> (4 pts) — <code>common[].type includes &quot;TransparencyReport&quot;</code></li>
+  <li><strong>Agent Skill</strong> (3 pts) — <code>common[].type includes &quot;AgentSkill&quot;, graded by who authored it</code></li>
+  <li><strong>Command-line interface</strong> (3 pts) — <code>common[].type includes &quot;CLI&quot;</code></li>
+  <li><strong>Compliance published</strong> (3 pts) — <code>common[].type includes &quot;Compliance&quot;</code></li>
+  <li><strong>Deprecation policy</strong> (3 pts) — <code>common[].type includes &quot;Deprecation&quot; (alias-aware)</code></li>
+  <li><strong>Trust center</strong> (3 pts) — <code>common[].type includes &quot;TrustCenter&quot; or &quot;Trust&quot;</code></li>
+  <li><strong>Webhooks advertised</strong> (3 pts) — <code>common[].type includes &quot;Webhooks&quot;</code></li>
+  <li><strong>Compliance attestations as data</strong> (2 pts) — <code>common[].type includes &quot;Attestations&quot;</code></li>
+  <li><strong>Data processing as data</strong> (2 pts) — <code>common[].type includes &quot;DataProcessing&quot;</code></li>
+  <li><strong>Deprecation policy as data</strong> (2 pts) — <code>common[].type includes &quot;DeprecationSchedule&quot;</code></li>
+  <li><strong>Postman collection</strong> (2 pts) — <code>common[].type includes &quot;Postman&quot; (alias-aware), graded by who authored it</code></li>
+  <li><strong>Public roadmap</strong> (2 pts) — <code>common[].type includes &quot;RoadMap&quot; or &quot;Roadmap&quot;</code></li>
+  <li><strong>Terms as data</strong> (2 pts) — <code>common[].type includes &quot;UsageTerms&quot;</code></li>
+  <li><strong>AI usage preferences as data</strong> (1 pt) — <code>common[].type includes &quot;AIPreferences&quot;</code></li>
+  <li><strong>Data license as data</strong> (1 pt) — <code>common[].type includes &quot;DataLicense&quot;</code></li>
+  <li><strong>Eligibility as data</strong> (1 pt) — <code>common[].type includes &quot;Eligibility&quot;</code></li>
+  <li><strong>Leadership page</strong> (1 pt) — <code>common[].type includes Leadership, LeadershipTeam, Management or ExecutiveTeam</code></li>
+  <li><strong>Newsroom</strong> (1 pt) — <code>common[].type includes Newsroom, PressReleases, Press or News</code></li>
+</ul>
+
+<h3>Who keeps this file</h3>
+<p>API Evangelist maintains this file at <a href="https://github.com/api-evangelist/pagar-me">github.com/api-evangelist/pagar-me</a>. If you work at Pagar.me, you can <a href="https://github.com/api-evangelist/pagar-me/issues/new">open an issue</a> or a pull request to add or correct an entry. You can also publish your own APIs.json at <code>/.well-known/apis.json</code> on your domain, which earns the self-hosting check and makes the file yours.</p>
+<p>See the full rating on the <a href="https://apis.io/providers/pagar-me/">Pagar.me profile</a>, and how every check is scored at <a href="https://apis.io/rating/">apis.io/rating</a>.</p>
