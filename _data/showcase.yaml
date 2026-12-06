@@ -6,7 +6,7 @@
   description: Fitness tracking and health data
   image: /images/showcase/fitbit.png
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.14'
 - view_sort: B
@@ -16,7 +16,7 @@
   description: General purpose API utility services
   image: /images/showcase/neutrino.png
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
 - view_sort: C
@@ -26,7 +26,7 @@
   description: Online appointment scheduling
   image: /images/showcase/actuity-scheduling.png
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.14'
 - view_sort: D
@@ -36,7 +36,7 @@
   description: Online survey and feedback platform
   image: /images/showcase/checkmarket.png
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.14'
 - view_sort: E
@@ -46,7 +46,7 @@
   description: DNS monitoring and testing tools
   image: /images/showcase/dns-check.png
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.14'
 - view_sort: F
@@ -56,7 +56,7 @@
   description: Social media search and monitoring
   image: /images/showcase/social-searcher.png
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.14'
 - view_sort: G1
@@ -66,7 +66,7 @@
   description: Website uptime monitoring
   image: /images/showcase/super-monitoring.png
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.14'
 - view_sort: G2
@@ -76,7 +76,7 @@
   description: Directory of Twitch chat bots
   image: /images/showcase/twitch-bot-directory.png
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.15'
 - view_sort: G3
@@ -86,7 +86,7 @@
   description: Recipe and food data API
   image: /images/showcase/spoonacular.png
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.14'
 - view_sort: H
@@ -96,7 +96,7 @@
   description: IP geolocation and network intelligence
   image: /images/showcase/ipinfo.png
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.14'
 - view_sort: I
@@ -106,7 +106,7 @@
   description: Weather data and forecasts
   image: /images/showcase/weatherbit.png
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.14'
 - view_sort: J
@@ -116,7 +116,7 @@
   description: IP geolocation and WHOIS data
   image: /images/showcase/ipwhois.png
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.14'
 - view_sort: K
@@ -126,7 +126,7 @@
   description: Real estate and property data
   image: /images/showcase/estated.png
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '1.0'
 - view_sort: L
@@ -136,7 +136,7 @@
   description: API documentation platform
   image: /images/showcase/bump-sh.png
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 9
   spec_version: '0.16'
 - view_sort: L2
@@ -146,7 +146,7 @@
   description: Business workflows, mini apps and bots in MAX and Telegram
   image: /images/showcase/appsmax.png
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
 - view_sort: M
@@ -156,7 +156,7 @@
   description: APIs.json-powered API search engine
   image: /images/showcase/apis-io.png
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 19
   spec_version: '0.23'
 - view_sort: N-2s-the-most-everything-api
@@ -168,7 +168,7 @@
   source: all/2s-the-most-everything-api
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 113
   spec_version: '0.16'
   added: '2026-10-20'
@@ -182,7 +182,7 @@
   image: /images/showcase/5dollarfootballapi.png
   source: all/5dollarfootballapi
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.16'
 - view_sort: N-ablo
@@ -195,7 +195,7 @@
   source: all/abloatai
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
 - view_sort: N-admakeai
@@ -207,7 +207,7 @@
   source: all/admakeai
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
 - view_sort: N-ai-applyd
@@ -223,7 +223,7 @@
   api_count: 2
   spec_version: '0.23'
   added: '2026-10-20'
-  last_http_status: 404
+  last_http_status: 403
 - view_sort: N-alphaai
   name: AlphaAI
   identifier: alphaai
@@ -233,7 +233,7 @@
   source: all/alphaai
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.21'
 - view_sort: N-api
@@ -245,7 +245,7 @@
   source: GitHub code search
   found_by: github
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.14'
   added: '2026-10-20'
@@ -258,7 +258,7 @@
   source: all/aviation-edge
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
 - view_sort: N-api-met-no
   name: api.met.no
@@ -269,7 +269,7 @@
   source: all/meteorologisk-institutt
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 32
   spec_version: '0.15'
 - view_sort: N-api-snap
@@ -281,7 +281,7 @@
   source: all/api-snap
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.18'
 - view_sort: N-apibara-tech
@@ -293,7 +293,7 @@
   source: all/apibara-tech
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.23'
   added: '2026-10-20'
@@ -306,7 +306,7 @@
   source: all/apideck
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 7
   spec_version: '0.16'
 - view_sort: N-apipj
@@ -319,7 +319,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.19'
   added: '2026-10-20'
@@ -334,7 +334,7 @@
   source: all/appstorespy
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 6
   spec_version: '0.21'
   added: '2026-10-20'
@@ -349,7 +349,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 3
   spec_version: '0.19'
   added: '2026-10-20'
@@ -362,7 +362,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.19'
   added: '2026-10-20'
@@ -378,7 +378,7 @@
   source: network probe 2026-10-17
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 3
   spec_version: '0.19'
   added: '2026-10-20'
@@ -392,7 +392,7 @@
   source: all/brick-blue
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -405,7 +405,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.23'
   added: '2026-10-20'
@@ -419,7 +419,7 @@
   source: network probe 2026-10-17
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 6
   spec_version: '0.19'
   added: '2026-10-20'
@@ -432,7 +432,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -445,8 +445,8 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
-  api_count: 20
+  verified: '2026-12-06'
+  api_count: 21
   spec_version: '0.24'
   added: '2026-10-20'
 - view_sort: N-chargealong
@@ -460,7 +460,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -474,7 +474,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.20'
   added: '2026-10-20'
@@ -488,7 +488,7 @@
   source: network probe 2026-10-17
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -501,7 +501,7 @@
   source: all/commsharbor
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -515,7 +515,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.16'
   added: '2026-10-20'
@@ -528,7 +528,7 @@
   source: all/comunicate-top-api
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.18'
   added: '2026-10-20'
@@ -542,7 +542,7 @@
   source: all/crob-at
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
 - view_sort: N-curatorsearch
@@ -555,7 +555,7 @@
   source: all/curatorsearch
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.23'
   added: '2026-10-20'
@@ -570,9 +570,23 @@
   source: all/cyclecalcs
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
+- view_sort: N-dataxapi
+  name: DataXAPI
+  identifier: dataxapi
+  url: https://dataxapi.com/.well-known/apis.json
+  description: Public market data as structured JSON, including WeChat Official Accounts, WeChat Channels,
+    Xiaohongshu and Douyin
+  image: /images/showcase/dataxapi.png
+  source: apis-json/apis-json-website#11
+  found_by: submission
+  added: '2026-12-06'
+  status: live
+  verified: '2026-12-06'
+  api_count: 1
+  spec_version: '0.19'
 - view_sort: N-debitura
   name: Debitura
   identifier: debitura
@@ -582,7 +596,7 @@
   source: all/debitura
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 3
   spec_version: '0.20'
 - view_sort: N-deepinquiry
@@ -595,7 +609,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.14'
   added: '2026-10-20'
@@ -612,7 +626,7 @@
   image: /images/showcase/device-specs-api.jpg
   source: all/device-specs-api
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
 - view_sort: N-discgolfapi
@@ -624,7 +638,7 @@
   image: /images/showcase/discgolfapi.png
   source: all/discgolfapi
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
 - view_sort: N-ean-search-api
@@ -636,7 +650,7 @@
   source: all/barcode-scanners
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
 - view_sort: N-edelweiss-hotel-polyana-api
   name: Edelweiss Hotel Polyana
@@ -650,7 +664,7 @@
   source: all/edelweiss-hotel-polyana-api
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 5
   spec_version: '0.16'
   added: '2026-10-20'
@@ -663,7 +677,7 @@
   source: all/editalmd
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -676,7 +690,7 @@
   source: all/email-verifier-api
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.16'
 - view_sort: N-eventwren
@@ -688,7 +702,7 @@
   source: all/eventwren
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.19'
   added: '2026-10-20'
@@ -706,10 +720,11 @@
   image: /images/showcase/famxplor-family-travel-api.jpg
   source: all/famxplor-family-travel-api
   found_by: probe
-  status: live
+  status: unreachable
   verified: '2026-11-07'
   api_count: 1
   spec_version: '0.19'
+  last_http_status: 402
 - view_sort: N-farmdash-apis
   name: FarmDash
   identifier: farmdash-apis
@@ -720,7 +735,7 @@
   source: network probe 2026-10-17
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.16'
   added: '2026-10-20'
@@ -733,7 +748,7 @@
   image: /images/showcase/faturapdf-brazilian-invoice-receipt-pdf-api.png
   source: all/faturapdf-brazilian-invoice-receipt-pdf-api
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.16'
 - view_sort: N-flatin-pt
@@ -751,7 +766,7 @@
   source: all/flatin-pt
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 4
   spec_version: '0.23'
   added: '2026-10-20'
@@ -767,7 +782,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.23'
   added: '2026-10-20'
@@ -780,7 +795,7 @@
   source: all/foxycart
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.14'
 - view_sort: N-free-crypto-news-api
@@ -791,11 +806,12 @@
   image: /images/showcase/free-crypto-news-api.ico
   source: GitHub code search
   found_by: github
-  status: live
+  status: unreachable
   verified: '2026-11-07'
   api_count: 1
   spec_version: '0.15'
   added: '2026-10-20'
+  last_http_status: 404
 - view_sort: N-gatiflow
   name: GatiFlow
   identifier: gatiflow
@@ -805,7 +821,7 @@
   source: all/gatiflow
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -819,7 +835,7 @@
   source: all/gender-api
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.15'
 - view_sort: N-genderapi
@@ -831,7 +847,7 @@
   source: all/genderapi
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.23'
   added: '2026-10-20'
@@ -844,7 +860,7 @@
   source: all/grade
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -858,7 +874,7 @@
   source: all/graph8
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.21'
 - view_sort: N-gumlet-apis
@@ -871,7 +887,7 @@
   source: network probe 2026-10-17
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.23'
   added: '2026-10-20'
@@ -884,7 +900,7 @@
   source: all/hagglebee
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.19'
   added: '2026-10-20'
@@ -896,7 +912,7 @@
   image: /images/showcase/hellosafe-atlas.png
   source: all/hellosafe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.18'
 - view_sort: N-hookpulse
@@ -908,7 +924,7 @@
   source: all/hookpulse
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -923,7 +939,7 @@
   source: network probe 2026-10-17
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.18'
   added: '2026-10-20'
@@ -937,10 +953,25 @@
   source: all/humanmirror
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.23'
   added: '2026-10-20'
+- view_sort: N-humanshot
+  name: HumanShot GEO Probe
+  identifier: humanshot
+  url: https://humanshot.dev/.well-known/apis.json
+  description: Regional ChatGPT web search answers and source links for GEO research.
+  image: /images/showcase/humanshot.svg
+  also_at:
+  - https://humanshot.dev/apis.json
+  source: apis-json/apis-json-website#10
+  found_by: submission
+  added: '2026-12-06'
+  status: live
+  verified: '2026-12-06'
+  api_count: 1
+  spec_version: '0.25'
 - view_sort: N-i6eal-open-ai-data-api
   name: i6eal Open AI Data API
   identifier: i6eal-open-ai-data-api
@@ -951,7 +982,7 @@
   image: /images/showcase/i6eal-open-ai-data-api.png
   source: all/i6eal-open-ai-data-api
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.22'
 - view_sort: N-ibanforge
@@ -965,7 +996,7 @@
   source: all/ibanforge
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
 - view_sort: N-imaginode
@@ -978,7 +1009,7 @@
   source: all/imaginode
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.18'
   added: '2026-10-20'
@@ -991,7 +1022,7 @@
   image: /images/showcase/infer-by-flow7.png
   source: all/infer-by-flow7
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
 - view_sort: N-invoicecraftly
@@ -1004,7 +1035,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.23'
   added: '2026-10-20'
@@ -1017,7 +1048,7 @@
   source: all/geoplugin
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
 - view_sort: N-kairos-facial-recognition-api
   name: Kairos Facial Recognition API
@@ -1031,7 +1062,7 @@
   source: all/kairos-ar
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.14'
 - view_sort: N-kronos-quant-signal-api
@@ -1044,7 +1075,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.20'
   added: '2026-10-20'
@@ -1057,7 +1088,7 @@
   image: /images/showcase/leadping.png
   source: all/leadping
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 4
   spec_version: '0.22'
 - view_sort: N-legal-ge-public-apis
@@ -1071,7 +1102,7 @@
   image: /images/showcase/legal-ge-public-apis.png
   source: all/legal-ge-public-apis
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.19'
 - view_sort: N-linkagi-model-api
@@ -1085,7 +1116,7 @@
   image: /images/showcase/linkagi-model-api.svg
   source: all/linkagi-model-api
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
 - view_sort: N-listen-notes-apis
@@ -1098,7 +1129,7 @@
   source: network probe 2026-10-17
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.23'
   added: '2026-10-20'
@@ -1112,7 +1143,7 @@
   source: all/listings-api
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.14'
 - view_sort: N-loa-healthcare-pricing-api
@@ -1123,7 +1154,7 @@
   image: /images/showcase/loa-healthcare-pricing-api.png
   source: all/loa-healthcare-pricing-api
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
 - view_sort: N-localscreenshot
@@ -1135,7 +1166,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.23'
   added: '2026-10-20'
@@ -1149,7 +1180,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -1164,7 +1195,7 @@
   source: all/lone-wolf
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 18
   spec_version: '0.16'
 - view_sort: N-madeonsol
@@ -1177,7 +1208,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 5
   spec_version: '0.19'
   added: '2026-10-20'
@@ -1191,7 +1222,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 3
   spec_version: '0.19'
   added: '2026-10-20'
@@ -1204,7 +1235,7 @@
   image: /images/showcase/makebimi.png
   source: all/makebimi
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.22'
 - view_sort: N-mediaruntime-apis
@@ -1217,7 +1248,7 @@
   source: network probe 2026-10-17
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.23'
   added: '2026-10-20'
@@ -1231,7 +1262,7 @@
   source: all/meta-agent-tools
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -1244,7 +1275,7 @@
   source: all/microlink-io
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '1.0'
 - view_sort: N-mobileapi-dev
@@ -1256,7 +1287,7 @@
   source: all/mobileapi-dev
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.16'
 - view_sort: N-monitly
@@ -1269,7 +1300,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.16'
   added: '2026-10-20'
@@ -1282,11 +1313,12 @@
   image: /images/showcase/monocrawl.png
   source: apis.io add-form submission
   found_by: submission
-  status: live
+  status: unreachable
   verified: '2026-11-07'
   api_count: 2
   spec_version: '0.19'
   added: '2026-10-20'
+  last_http_status: 404
 - view_sort: N-mydentify-public-apis
   name: Mydentify Public APIs
   identifier: mydentify-public-apis
@@ -1296,7 +1328,7 @@
   image: /images/showcase/mydentify-public-apis.svg
   source: all/mydentify-public-api
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
 - view_sort: N-mystars-faas
@@ -1309,7 +1341,7 @@
   source: all/mystars-faas-fulfilment-api
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.18'
 - view_sort: N-noms
@@ -1336,7 +1368,7 @@
   source: all/nutrientsdb
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
 - view_sort: N-offendersearch
@@ -1349,7 +1381,7 @@
   source: network probe 2026-10-17
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 3
   spec_version: '0.19'
   added: '2026-10-20'
@@ -1362,7 +1394,7 @@
   source: all/opencage
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.15'
 - view_sort: N-openmercantil
@@ -1373,7 +1405,7 @@
   image: /images/showcase/openmercantil.png
   source: all/openmercantil
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.16'
 - view_sort: N-p2flux
@@ -1386,7 +1418,7 @@
   source: all/p2flux
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.23'
   added: '2026-10-20'
@@ -1399,7 +1431,7 @@
   source: all/pageaudit
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -1412,7 +1444,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.23'
   added: '2026-10-20'
@@ -1425,7 +1457,7 @@
   source: all/parseforme
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
   added: '2026-10-20'
@@ -1438,7 +1470,7 @@
   source: all/pdfgeneratorapi
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.15'
 - view_sort: N-pexafy
@@ -1449,7 +1481,7 @@
   image: /images/showcase/pexafy.png
   source: all/pexafy
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.21'
 - view_sort: N-pixelixe
@@ -1463,7 +1495,7 @@
   source: all/pixelixe
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.14'
 - view_sort: N-plinth-us-grants-data
@@ -1476,7 +1508,7 @@
   image: /images/showcase/plinth-us-grants-data.svg
   source: all/plinth-us-grants-data
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.19'
 - view_sort: N-plotapi
@@ -1488,7 +1520,7 @@
   source: all/plotapi
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.17'
 - view_sort: N-pontofato
@@ -1500,7 +1532,7 @@
   source: all/pontofato
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -1514,7 +1546,7 @@
   source: all/postalform-apis
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.20'
   added: '2026-10-20'
@@ -1529,7 +1561,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -1542,7 +1574,7 @@
   source: apis-json/api-json#133
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 3
   spec_version: '0.24'
   added: '2026-11-07'
@@ -1557,7 +1589,7 @@
   image: /images/showcase/qr-code-crafter.png
   source: all/qr-code-crafter
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
 - view_sort: N-quickchart
@@ -1569,7 +1601,7 @@
   source: all/quickchart
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.14'
 - view_sort: N-radar-cnpj
@@ -1582,7 +1614,7 @@
   source: all/radar-cnpj
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -1596,7 +1628,7 @@
   source: all/openuv
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 3
   spec_version: '0.14'
 - view_sort: N-routebase
@@ -1609,7 +1641,7 @@
   source: all/routebase
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.24'
   added: '2026-10-20'
@@ -1623,7 +1655,7 @@
   source: all/roxyapi
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 19
   spec_version: '0.21'
 - view_sort: N-rtcstats
@@ -1635,7 +1667,7 @@
   source: network probe 2026-10-17
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 3
   spec_version: '0.21'
   added: '2026-10-20'
@@ -1648,7 +1680,7 @@
   image: /images/showcase/rugspull-read-api.png
   source: all/rugspull-read-api
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
 - view_sort: N-sagaris
@@ -1661,7 +1693,7 @@
   source: all/sagaris
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.19'
 - view_sort: N-schemasure
@@ -1674,7 +1706,7 @@
   source: all/schemasure
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 11
   spec_version: '0.18'
 - view_sort: N-sharpapi
@@ -1686,7 +1718,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   added: '2026-10-20'
 - view_sort: N-skinory
@@ -1699,7 +1731,7 @@
   source: all/skinory
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.23'
   added: '2026-10-20'
@@ -1707,12 +1739,12 @@
   name: SkyV2X
   identifier: skyv2x-v2json
   url: https://v2json.skyv2x.com/apis.json
-  description: ''
+  description: Free public V2X message codec
   image: /images/showcase/skyv2x-v2json.png
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -1725,7 +1757,7 @@
   source: apis-json/apis-json-website#8
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.25'
   added: '2026-11-07'
@@ -1738,11 +1770,12 @@
   image: /images/showcase/snowsignals.png
   source: all/snowsignals
   found_by: catalog
-  status: live
+  status: unreachable
   verified: '2026-11-07'
   api_count: 1
   spec_version: '0.18'
   added: '2026-10-20'
+  last_http_status: 404
 - view_sort: N-socialcrawl
   name: SocialCrawl
   identifier: socialcrawl
@@ -1753,7 +1786,7 @@
   image: /images/showcase/socialcrawl.png
   source: all/socialcrawl
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.23'
 - view_sort: N-sorsa
@@ -1766,7 +1799,7 @@
   image: /images/showcase/sorsa.png
   source: all/sorsa
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.16'
 - view_sort: N-southendonsea-city
@@ -1779,7 +1812,7 @@
   image: /images/showcase/southendonsea-city.svg
   source: all/southendonsea
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
 - view_sort: N-sunrise-and-sunset
@@ -1791,7 +1824,7 @@
   source: all/sunrise-and-sunset
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.14'
 - view_sort: N-suprsonic
@@ -1803,7 +1836,7 @@
   source: all/suprsonic
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.18'
 - view_sort: N-sylvia-api
@@ -1816,7 +1849,7 @@
   image: /images/showcase/sylvia-api.svg
   source: all/sylvia-api
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 6
   spec_version: '0.21'
 - view_sort: N-synthient
@@ -1829,7 +1862,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.23'
   added: '2026-10-20'
@@ -1843,7 +1876,7 @@
   source: all/tadeus-api
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.18'
 - view_sort: N-tickerinside
@@ -1856,7 +1889,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   added: '2026-10-20'
@@ -1869,7 +1902,7 @@
   source: all/automation-preflight-api
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.21'
 - view_sort: N-travel-risk-api
@@ -1881,7 +1914,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.18'
   added: '2026-10-20'
@@ -1894,7 +1927,7 @@
   image: /images/showcase/tvarka-atk-api.svg
   source: all/tvarka-atk-api
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
 - view_sort: N-vectorizer-ai
@@ -1906,7 +1939,7 @@
   image: /images/showcase/vectorizer-ai.png
   source: all/vectorizer-ai
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.20'
 - view_sort: N-venue-authority
@@ -1931,7 +1964,7 @@
   source: all/virtuosis-voice-biomarker-api
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.23'
 - view_sort: N-waodao
@@ -1944,7 +1977,7 @@
   image: /images/showcase/waodao.png
   source: all/waodao
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.19'
   also_at: https://waodao.ai/.well-known/apis.json
@@ -1958,7 +1991,7 @@
   image: /images/showcase/we-ultrarich.png
   source: all/wegtultrarich
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.21'
   also_at: https://api.wegtultrarich.org/.well-known/apis.json
@@ -1971,7 +2004,7 @@
   source: all/wealthville-defi-liquidity-pool-scores-api-solana-evm
   found_by: probe
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.16'
 - view_sort: N-x402-list-api
@@ -1983,7 +2016,7 @@
   image: /images/showcase/x402-list-api.png
   source: all/x402-list-api
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 1
   spec_version: '0.23'
 - view_sort: N-xquik
@@ -1994,7 +2027,7 @@
   image: /images/showcase/xquik.png
   source: all/xquik-api
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 3
   spec_version: '0.21'
 - view_sort: N-yarnhen
@@ -2006,7 +2039,7 @@
   source: all/yarnhen
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.19'
   added: '2026-10-20'
@@ -2022,7 +2055,7 @@
   source: apis.io add-form submission
   found_by: submission
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.18'
   added: '2026-10-20'
@@ -2035,7 +2068,7 @@
   source: all/yawplet
   found_by: catalog
   status: live
-  verified: '2026-11-07'
+  verified: '2026-12-06'
   api_count: 2
   spec_version: '0.19'
   added: '2026-10-20'
