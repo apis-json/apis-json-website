@@ -1,0 +1,52 @@
+---
+layout: post
+title: "What's New in APIs.json 0.26"
+date: 2026-12-18
+tags:
+  - specification
+  - 0.26
+image: /images/whats-new-in-apis-json-026.png
+---
+
+<p>APIs.json 0.26 gives names to the things APIs.json indexes were already pointing at. It registers fifteen property types and eighteen alternate spellings, each measured across 54,143 indexes in the APIs.io catalog and the 347 that providers host on their own domains, and it answers three questions the community had left open.</p>
+
+<p>Under 0.25, <strong>201 of the 347 self-hosted indexes</strong> on the <a href="/">showcase</a> validated in full. Under 0.26, <strong>228 do</strong>. Across the catalog, valid property references rise from 93.8% to 95.9%: 71,429 more of them.</p>
+
+<h3>The type that was never there</h3>
+
+<p>An APIs.json index often points at another one: a parent company's, a partner's, a second index for another product line. Publishers wrote <code>APIsJSON</code> for that pointer, catalogs read it, and this project's own tooling looks for it. It was never a reserved word. 0.26 registers <code>APIsJSON</code> and <code>APIsYAML</code>.</p>
+
+<h3>Terms, data and preferences an agent can read</h3>
+
+<p>The larger group are disclosures a consumer, or an agent acting for one, needs before it integrates: who may sign up, what the terms allow, what licence covers the data, what the provider prefers about AI use, and when things are being retired. APIs.io writes them as machine-readable documents for thousands of providers, and providers have started publishing them on their own domains:</p>
+
+<ul>
+  <li><code>DataProcessing</code>: 18,022 catalog indexes, 7 self-hosted publishers</li>
+  <li><code>UsageTerms</code>: 15,655 and 2</li>
+  <li><code>Eligibility</code>: 13,952 and 4</li>
+  <li><code>DataLicense</code>: 12,113 and 2</li>
+  <li><code>AIPreferences</code>: 8,689 and 6</li>
+  <li><code>DeprecationSchedule</code>: 449 and 8</li>
+</ul>
+
+<p>Alongside them: <code>CookiePolicy</code> and <code>Imprint</code>, the legal notice EU sites must publish; <code>Sitemap</code>; <code>Dataset</code>, for downloadable data described in a format such as Croissant; and <code>LLMsFullTxt</code>, the companion to llms.txt.</p>
+
+<h3>The spellings agents actually use</h3>
+
+<p>Most of the eighteen alternate spellings come from self-hosted indexes, and most of those are agent-era words. Twelve publishers write <code>llms.txt</code> for LLMsTxt, twelve write <code>OAuthProtectedResource</code> for the RFC 9728 document 0.25 named ProtectedResourceMetadata, and eight write <code>OAuthAuthorizationServer</code> for AuthorizationServerMetadata. They now validate. Every name and spelling is on the <a href="/format/reservedwords">reserved words</a> page.</p>
+
+<h3>Three open questions, answered</h3>
+
+<ul>
+  <li><strong>accessModel and deliveryModel.</strong> Nearly every APIs.io catalog index carries both, describing how a consumer gets access (pricing, onboarding, trial) and how the APIs are delivered (hosted, self-hosted, open core, library). 0.26 defines them as optional objects, with recommended values taken from the ones in use (<a href="https://github.com/apis-json/api-json/issues/124" target="_blank" rel="noopener">#124</a>).</li>
+  <li><strong>gRPC and JSON-RPC.</strong> The vocabulary could name a Protobuf file but neither protocol. <code>gRPC</code> and <code>OpenRPC</code> are now property types (<a href="https://github.com/apis-json/api-json/issues/126" target="_blank" rel="noopener">#126</a>).</li>
+  <li><strong>Version numbers.</strong> Every published version of APIs.json is 0.x, and the schema now says so, so a file declaring <code>1.0</code> is flagged rather than silently accepted (<a href="https://github.com/apis-json/apis-json-website/issues/3" target="_blank" rel="noopener">#3</a>).</li>
+</ul>
+
+<p>Five passages of the text are also tidied, from issues opened in 2014: Expiration and Link Relation use MUST, MAY and RECOMMENDED; the empty "Other Formats" section is gone; an included file's <code>name</code> is optional; and Security Considerations now covers bulk collection of the contact details an index publishes.</p>
+
+<h3>What is not in it</h3>
+
+<p>The largest invalid values in the catalog, among them <code>Hosts</code>, <code>Vendors</code> and <code>CapabilityMap</code>, are one catalog's internal pointers, not words publishers use, and they belong in extensions. So does a secondary-market listing. Neither was promoted.</p>
+
+<p>Read the <a href="https://apisjson.org/format/apisjson_0.26.txt" target="_blank">0.26 specification</a> or the <a href="https://apisjson.org/format/schema_0.26.yml" target="_blank">schema</a>, see <a href="https://github.com/apis-json/diff/compare/v0.25...v0.26" target="_blank" rel="noopener">what changed since 0.25</a>, and follow the discussion in <a href="https://github.com/apis-json/api-json/pull/136" target="_blank" rel="noopener">pull request #136</a>.</p>

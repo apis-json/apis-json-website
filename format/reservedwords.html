@@ -22,7 +22,7 @@ description: The reserved property type keywords for APIs.json — the standard 
 </div>
 
 <div class="note">
-  These reserved words apply to the <code>type</code> field of each entry in the <code>properties</code> array of an API entry, in the root-level <code>common</code> array, and in the <code>prompts</code>, <code>rules</code>, and <code>workflows</code> collections added in 0.21 (at both the top level and the API level). They are validated by the <a href="https://github.com/apis-json/api-json/blob/develop/spec/schema_0.25.yml">JSON Schema</a> included with the specification.
+  These reserved words apply to the <code>type</code> field of each entry in the <code>properties</code> array of an API entry, in the root-level <code>common</code> array, and in the <code>prompts</code>, <code>rules</code>, and <code>workflows</code> collections added in 0.21 (at both the top level and the API level). They are validated by the <a href="https://github.com/apis-json/api-json/blob/develop/spec/schema_0.26.yml">JSON Schema</a> included with the specification.
 </div>
 
 <div class="note">
@@ -32,6 +32,8 @@ description: The reserved property type keywords for APIs.json — the standard 
 <div class="word-group">
   <h2>Technical Contracts</h2>
   <div class="word-grid">
+    <span class="word-badge" title="New in 0.26">OpenRPC</span>
+    <span class="word-badge" title="New in 0.26">gRPC</span>
     <span class="word-badge">ALPS</span>
     <span class="word-badge">JSONForms</span>
     <span class="word-badge">DataContract</span>
@@ -146,6 +148,7 @@ description: The reserved property type keywords for APIs.json — the standard 
 <div class="word-group">
   <h2>Lifecycle</h2>
   <div class="word-grid">
+    <span class="word-badge" title="New in 0.26">DeprecationSchedule</span>
     <span class="word-badge">ChangeLog</span>
     <span class="word-badge">ReleaseNotes</span>
     <span class="word-badge">RoadMap</span>
@@ -247,6 +250,9 @@ description: The reserved property type keywords for APIs.json — the standard 
 <div class="word-group">
   <h2>Discovery &amp; Catalog</h2>
   <div class="word-grid">
+    <span class="word-badge" title="New in 0.26">APIsJSON</span>
+    <span class="word-badge" title="New in 0.26">APIsYAML</span>
+    <span class="word-badge" title="New in 0.26">Sitemap</span>
     <span class="word-badge">PublicAPIsListing</span>
     <span class="word-badge">Review</span>
   </div>
@@ -298,6 +304,7 @@ description: The reserved property type keywords for APIs.json — the standard 
 <div class="word-group">
   <h2>Agent &amp; AI Surface</h2>
   <div class="word-grid">
+    <span class="word-badge" title="New in 0.26">LLMsFullTxt</span>
     <span class="word-badge" title="New in 0.22">A2A</span>
     <span class="word-badge" title="New in 0.22">AgentCard</span>
     <span class="word-badge" title="New in 0.22">AgenticAccess</span>
@@ -404,9 +411,47 @@ description: The reserved property type keywords for APIs.json — the standard 
 </div>
 
 <div class="word-group">
+  <h2>Data, Terms &amp; Preferences</h2>
+  <div class="word-grid">
+    <span class="word-badge" title="New in 0.26">DataProcessing</span>
+    <span class="word-badge" title="New in 0.26">UsageTerms</span>
+    <span class="word-badge" title="New in 0.26">Eligibility</span>
+    <span class="word-badge" title="New in 0.26">DataLicense</span>
+    <span class="word-badge" title="New in 0.26">AIPreferences</span>
+    <span class="word-badge" title="New in 0.26">Dataset</span>
+  </div>
+</div>
+
+<div class="word-group">
+  <h2>Legal</h2>
+  <div class="word-grid">
+    <span class="word-badge" title="New in 0.26">CookiePolicy</span>
+    <span class="word-badge" title="New in 0.26">Imprint</span>
+  </div>
+</div>
+
+<div class="word-group">
   <h2>Accepted alternate spellings</h2>
   <p style="font-size:0.9rem; color:#555;">These spellings validate, because publishers already use them. Prefer the canonical name in new indexes.</p>
   <div class="word-grid">
+    <span class="word-badge" style="background:#fff">AboutUs</span>
+    <span class="word-badge" style="background:#fff">APIsJson</span>
+    <span class="word-badge" style="background:#fff">Errors</span>
+    <span class="word-badge" style="background:#fff">Investors</span>
+    <span class="word-badge" style="background:#fff">LegalNotice</span>
+    <span class="word-badge" style="background:#fff">LLMs</span>
+    <span class="word-badge" style="background:#fff">llms</span>
+    <span class="word-badge" style="background:#fff">LLMS</span>
+    <span class="word-badge" style="background:#fff">llms.txt</span>
+    <span class="word-badge" style="background:#fff">LLMs.txt</span>
+    <span class="word-badge" style="background:#fff">LLMsFull</span>
+    <span class="word-badge" style="background:#fff">OAuthAuthorizationServer</span>
+    <span class="word-badge" style="background:#fff">OAuthAuthorizationServerMetadata</span>
+    <span class="word-badge" style="background:#fff">OAuthProtectedResource</span>
+    <span class="word-badge" style="background:#fff">OAuthProtectedResourceMetadata</span>
+    <span class="word-badge" style="background:#fff">RSS</span>
+    <span class="word-badge" style="background:#fff">RSSFeed</span>
+    <span class="word-badge" style="background:#fff">SLA</span>
     <span class="word-badge" style="background:#fff">A2AAgentCard</span>
     <span class="word-badge" style="background:#fff">API Documentation</span>
     <span class="word-badge" style="background:#fff">API Key</span>
