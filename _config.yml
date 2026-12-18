@@ -26,7 +26,8 @@ author:
 markdown:     kramdown
 
 permalink: /:categories/:year/:month/:day/:title/
-exclude: [".rvmrc", ".rbenv-version", "README.md", "Rakefile", "changelog.md", ".DS_Store"]
+include: [".well-known"]
+exclude: [".rvmrc", ".rbenv-version", "README.md", "Rakefile", "changelog.md", ".DS_Store", "scripts", "Gemfile", "Gemfile.lock"]
 
 paginate: 25
 paginate_path: "/blog/page:num"

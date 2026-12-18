@@ -1,4 +1,8 @@
 .DS_Store
+Gemfile
 gemfile
 Gemfile.lock
-_site
+_site/
+__pycache__/
+*.pyc
+node_modules/

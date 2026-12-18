@@ -1,9 +1,9 @@
 name: APIs.json
 description: The open source machine-readable format for describing API operations — a sitemap.xml for APIs that indexes OpenAPI specs, documentation, pricing, terms of service, and more, making APIs discoverable by APIs.io and other tools.
-url: https://apisjson.org/apis.json
+url: https://apisjson.org/.well-known/apis.json
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/apis-json-logo.jpg
 created: "2014-03-01"
-modified: "2026-05-02"
+modified: "2026-12-18"
 specificationVersion: "0.26"
 tags:
   - APIs.json
