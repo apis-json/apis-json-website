@@ -1,28 +1,70 @@
 ---
-layout: page
-title: About
+layout: default
+title: About APIs.json
+description: What APIs.json is, how it works, where it came from, and how the specification is maintained.
 ---
 
-<p class="uk-text-lead uk-text-center" style="font-size: 24px; margin-bottom: 10px;">{{ site.name }} {{ page.title }}</p>
-<p>This is the alpha version of the <a href="https://apis.io">APIs.io</a> search engine to help us define what is next for the API search engine. We are actively profiling new APIs and experimenting with different ways of organizing the APIs.json indexes and search--this site represents the latest of these iterations.</p>
-<p>This round we have broken up our <a href="https://github.com/apis-json/artisanal">Artisanal repo</a> that we are using to store all of the APIs.json of APIs profiled, but instead of publishing to a single repo, we now have things broken into the network search and the individual search nodes representing a single topic.</p>
-<center>
-<hr>
-<table width="90%">
-    <tr>
-        <td width="50" align="center">
-            <h2>Network</h2>
-            <p><img src="{{ site.url }}/assets/network.png" width="235"></p>
-            <p>This website reflects what we would call a network APIs.io node, providing a single APIs.json that utilizes the new network property for APIs.json to list many different search nodes. There is only a <a href="https://apis.io/apis.json">single APIs.json in this website</a>, which provides the search index for all of the others.</p>
-        </td>
-        <td width="50" align="center">
-            <h2>Search</h2>
-            <p><img src="{{ site.url }}/assets/search.png" width="250"></p>
-            <p>APIs.io search nodes are individual topics with many APIs profiled, providing a single cluster of APIs that represent a specific industry or type of APIs. There are just a handful of nodes identified, pulling some of the most well known APIs we have profiled, with others coming soon.</p>
-        </td>            
-        </td>
-    </tr>
-</table>
-<hr>
-</center>
-<p>The goal of breaking things into more modular chunks is to help reduce the processing power it takes to work with each node, but also reduce the cognitive load for anyone wanting to fork and put these APis to work. However, we still want to evolve a search engine that will not just discovery new APIs.json and make them available for discovery, but also make it easier to manage and work with thousands of different types of APIs.</p>
+{% assign adopters = site.data.showcase | where: "status", "live" %}
+{% assign api_total = 0 %}{% for s in adopters %}{% assign api_total = api_total | plus: s.api_count %}{% endfor %}
+
+<style>
+  .page-hero { padding: 1.5rem 0 1rem; }
+  .page-hero h1 { font-size: 1.8rem; font-weight: 800; color: #1a1a2e; margin-bottom: 0.5rem; }
+  .page-hero p { color: #555; font-size: 1.05rem; max-width: 760px; line-height: 1.7; }
+  .about-section { max-width: 760px; margin-bottom: 2rem; }
+  .about-section h2 { font-size: 1.15rem; font-weight: 700; color: #1a1a2e; margin: 1.5rem 0 0.6rem; }
+  .about-section p, .about-section li { color: #333; line-height: 1.75; }
+  .about-section pre { background: #f8f9fb; border: 1px solid #e3e7ee; border-radius: 8px; padding: 1rem; font-size: 0.85rem; }
+  .facts { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0 0.5rem; }
+  .fact { background: #f8f9fb; border: 1px solid #e3e7ee; border-radius: 8px; padding: 0.6rem 1rem; font-size: 0.9rem; color: #444; }
+  .fact strong { display: block; font-size: 1.3rem; color: #0d6efd; }
+</style>
+
+<div class="page-hero">
+  <h1>About APIs.json</h1>
+  <p>APIs.json is a machine-readable index of the APIs an organization offers. One file, served from the organization's own domain, lists its APIs and points to everything a person or a program needs to use them: the contracts, the documentation, the pricing, the terms, the status page and the support channels.</p>
+  <div class="facts">
+    <div class="fact"><strong>{{ site.data.showcase | where: "status", "live" | size }}</strong>providers publish one</div>
+    <div class="fact"><strong>{{ api_total }}</strong>APIs indexed by them</div>
+    <div class="fact"><strong>0.26</strong>current version</div>
+    <div class="fact"><strong>2014</strong>first published</div>
+  </div>
+</div>
+
+<div class="about-section">
+  <h2>The problem it solves</h2>
+  <p>An API is more than its endpoints. Before anyone can use one, they have to find its documentation, its machine-readable contract, its sign-up page, its pricing, its rate limits, its terms of service and somewhere to ask for help. Those live on different pages and different hosts, named differently by every provider. Search engines index the pages, not the relationships between them, and an agent trying to use an API has to guess.</p>
+  <p>APIs.json puts those relationships in one place that the provider controls. Anyone, human or machine, can request one well-known address on a domain and learn what APIs live there and where everything about them is.</p>
+
+  <h2>How it works</h2>
+  <p>A provider publishes a JSON or YAML document at <code>/.well-known/apis.json</code>, a well-known URI defined under <a href="https://www.rfc-editor.org/rfc/rfc8615" target="_blank" rel="noopener">RFC 8615</a>. The root path <code>/apis.json</code> also works. The document names the organization and lists its APIs. Each API carries a base URL, a human URL and a list of <strong>properties</strong>, each a typed link:</p>
+<pre>name: Example
+specificationVersion: "0.26"
+apis:
+  - name: Example API
+    baseURL: https://api.example.com
+    humanURL: https://example.com/docs
+    properties:
+      - type: OpenAPI
+        url: https://example.com/openapi.yml
+      - type: Pricing
+        url: https://example.com/pricing
+common:
+  - type: StatusPage
+    url: https://status.example.com</pre>
+  <p>The <code>type</code> of each property comes from a shared vocabulary of <a href="/format/reservedwords">reserved words</a>: OpenAPI, AsyncAPI, Documentation, Pricing, TermsOfService, StatusPage, MCPServer and over two hundred more. A provider can define its own types with an <code>x-</code> prefix. The <code>common</code> list holds properties that apply to every API in the file, and an index can include, overlay or point to other indexes.</p>
+
+  <h2>Where it came from</h2>
+  <p>Kin Lane and Steve Willmott created APIs.json and announced it at <a href="/2014/05/20/announcing-apisjson-at-gluecon-2014/">Gluecon in May 2014</a>, as a simple, open answer to API discovery. Over the years since, the vocabulary has grown with what providers actually publish: API contracts at first, then business and operational resources, and now the security, privacy and agent-facing surfaces that matter as more APIs are used by software acting for people.</p>
+
+  <h2>How it is maintained</h2>
+  <p>The specification is developed in the open at <a href="https://github.com/apis-json/api-json" target="_blank" rel="noopener">github.com/apis-json/api-json</a> under the MIT license. Each version has a text specification and a JSON Schema, and every change is checked automatically: the schema must be valid, the examples in the text must validate against it, and every reserved word the text lists must be one the schema accepts.</p>
+  <p>New property types are promoted by measured use. Before a release, the vocabulary is counted across tens of thousands of published indexes, from the <a href="https://apis.io" target="_blank" rel="noopener">APIs.io</a> catalog and from the providers on the <a href="/">showcase</a> who host their own. If publishers already use a word and the specification has none, it gets one. Each release explains what changed and why on the <a href="/blog/">blog</a>, and the <a href="https://github.com/apis-json/diff" target="_blank" rel="noopener">diff repository</a> shows every version side by side.</p>
+
+  <h2>Get involved</h2>
+  <ul>
+    <li><strong>Publish one.</strong> Serve an APIs.json at <code>/.well-known/apis.json</code> on your domain, validate it against the <a href="/format/schema_0.26.yml">0.26 schema</a>, and <a href="https://github.com/apis-json/apis-json-website/issues/new?title=Add%20our%20APIs.json%20to%20the%20showcase" target="_blank" rel="noopener">tell us</a> so we can add you to the showcase.</li>
+    <li><strong>Propose a change.</strong> Open an <a href="https://github.com/apis-json/api-json/issues" target="_blank" rel="noopener">issue</a> or a pull request. Measured evidence that publishers already use something carries the most weight.</li>
+    <li><strong>Read the specification.</strong> The <a href="/format/apisjson_0.26.txt">0.26 text</a>, the <a href="/schema/">schema reference</a> and the <a href="/properties/">property types</a>.</li>
+  </ul>
+</div>

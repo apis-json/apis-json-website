@@ -211,10 +211,10 @@
               <a class="nav-link{% if site.nav_active == 'properties' %} active{% endif %}" href="{{ site.url }}/properties/">Properties</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="https://github.com/apis-json/api-json/issues" target="_blank" rel="noopener">Issues</a>
+              <a class="nav-link{% if page.url == '/about/' %} active{% endif %}" href="{{ site.url }}/about/">About</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="https://github.com/orgs/apis-json/discussions" target="_blank" rel="noopener">Discussion</a>
+              <a class="nav-link" href="https://github.com/apis-json/api-json/issues" target="_blank" rel="noopener">Issues</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="https://github.com/apis-json" target="_blank" rel="noopener">GitHub</a>
