@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" role="img" aria-label="InternationalCall.co">
+  <!-- Static mirror of brand.primaryColor (#2563EB). Used ONLY by external
+       consumers that cannot run the app theme: the browser favicon and the
+       Founden platform sidebar avatar. In-app the mark is drawn by BrandGlyph
+       (business-components.tsx), which derives its color from the primary CSS
+       variable, so it recolors automatically. Update this file only when the
+       primaryColor hex in site-config changes. -->
+  <!-- The mark is an arc plus a dot. The whole composition (arc and dot together,
+       exact proportions and 12px spacing preserved) is rotated a further 90
+       degrees clockwise about the center via the wrapping group: the arc reaches
+       180deg total (its own rotate 90 plus the group rotate 90) and the dot
+       reaches 90deg. Keep this identical to BrandGlyph in business-components.tsx. -->
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#E7EEFD"/>
+  <g transform="rotate(90 32 32)">
+    <path d="M15 31 A23 23 0 0 1 49 31" stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(90 32 32)"/>
+    <circle cx="20" cy="32" r="6" fill="#2563EB"/>
+  </g>
+</svg>

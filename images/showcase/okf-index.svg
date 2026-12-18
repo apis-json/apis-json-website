@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>OKF Index</title>
+  <path fill="#176ab2" d="M1 8L16 15L31 8V24L16 31L1 24Z"/>
+  <path fill="#11b7ae" d="M16 15L31 8V24L16 31Z"/>
+  <path fill="#3c47b6" d="M1 16L16 23V31L1 24Z"/>
+  <path fill="#087b8a" d="M16 23L31 16V24L16 31Z"/>
+  <path fill="#ffac22" d="M2 6L15 1Q16 0 17 1L30 6L16 12Z"/>
+  <path fill="#ff7640" d="M16 12V6H30Z"/>
+</svg>

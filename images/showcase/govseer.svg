@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>.i{stroke:#0f2526}.d{fill:#0f2526}@media (prefers-color-scheme:dark){.i{stroke:#e6eeeb}.d{fill:#e6eeeb}}</style>
+  <rect x="6" y="6" width="20" height="20" rx="2.5" transform="rotate(45 16 16)" fill="none" stroke="#d1242c" stroke-width="2.6"/>
+  <path class="i" d="M9.2 16c2-3.1 4.3-4.6 6.8-4.6s4.8 1.5 6.8 4.6c-2 3.1-4.3 4.6-6.8 4.6S11.2 19.1 9.2 16Z" fill="none" stroke-width="1.9" stroke-linejoin="round"/>
+  <circle class="d" cx="16" cy="16" r="2.3"/>
+</svg>

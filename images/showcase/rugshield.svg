@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">RugShield: three advisors around a central shield</title>
+  <rect width="64" height="64" rx="13" fill="#f8f5ef"/>
+  <g fill="none" stroke="#35243f" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M6 10h11a4 4 0 0 1 4 4v11a4 4 0 0 1-4 4h-5l-5 4v-4a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4Z"/>
+    <path d="M27 10h10a4 4 0 0 1 4 4v11a4 4 0 0 1-4 4h-1l-4 4-4-4h-1a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4Z"/>
+    <path d="M47 10h11a4 4 0 0 1 4 4v11a4 4 0 0 1-4 4v4l-5-4h-6a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4Z"/>
+    <path d="M32 37 43 41v7c0 7-4 11-11 14-7-3-11-7-11-14v-7Z"/>
+  </g>
+</svg>
