@@ -1,0 +1,121 @@
+---
+layout: post
+title: "What is in the compsapi-com apis.yml"
+date: 2026-12-26
+tags:
+  - providers
+  - kin-score
+image: /images/whats-in-the-compsapi-com-apis-yml.png
+provider: compsapi-com
+---
+
+<p><a href="https://apis.io/providers/compsapi-com/"><img src="https://apis.io/badge/compsapi-com/card.svg" alt="compsapi-com on APIs.io — Kin Score by API Evangelist" height="40" style="height:40px;width:auto;max-width:100%"></a></p>
+
+<p><a href="https://apis.io/providers/compsapi-com/">compsapi-com</a> is profiled on APIs.io from a single APIs.json file, <a href="https://artifacts.apis.io/compsapi-com/apis.yml"><code>apis.yml</code></a>. CompsAPI provides a public API delivering eBay sold listings data with up to 1,095 days of price history and the real accepted Best Offer price. The file indexes <strong>4 APIs</strong> and <strong>37 common properties</strong>. 66 Kin Score checks read this file, and it earns <strong>118 of their 253 points</strong>. compsapi-com scores <strong>58.5</strong> (strong) on APIs.io; the badge above is live and shows the current score.</p>
+
+<h3>What the file contains</h3>
+<ul>
+  <li><strong>5 tags</strong>: Company, eBay, Data, Pricing, Marketplace</li>
+  <li><strong>Specification version:</strong> 0.20</li>
+  <li><strong>Created:</strong> 2026-10-30</li>
+  <li><strong>Modified:</strong> 2026-10-30</li>
+  <li><strong>Maintainers:</strong> 2 listed</li>
+</ul>
+<p><strong>Common properties</strong> (36 types) apply across every API in the file:</p>
+<p>AgenticAccess · AgentSkill · <a href="https://compsapi.com/.well-known/agent-skills/index.json">AgentSkills</a> · AIPreferences · Authentication · <a href="https://compsapi.com/blog">Blog</a> · ChangeLog · Conformance · Conventions · DataLicense · DataModel · DataProcessing · <a href="https://api.compsapi.com&lt;/span">DeveloperPortal</a> · <a href="https://compsapi.com/docs">Documentation</a> · DomainSecurity · Eligibility · ErrorCatalog · Hosts · JSONLD · LLMsTxt · <a href="https://app.compsapi.com">Login</a> · MCPServer · Plans · <a href="https://compsapi.com/pricing">Pricing</a> · <a href="https://compsapi.com/privacy">PrivacyPolicy</a> · RateLimits · <a href="https://app.compsapi.com">SignUp</a> · Spectral · <a href="https://compsapi.com/status">StatusPage</a> · <a href="https://app.compsapi.com/support">Support</a> · <a href="https://compsapi.com/terms">TermsOfService</a> · ToolCrosswalk · UsageTerms · Vendors · Vocabulary · <a href="https://compsapi.com/">Website</a></p>
+<p><strong>APIs</strong> (4):</p>
+<ul>
+  <li><a href="https://apis.io/apis/compsapi-com/compsapi-com-comps-api/">compsapi-com Comps API</a> — JSONSchema, OpenAPI</li>
+  <li><a href="https://apis.io/apis/compsapi-com/compsapi-com-health-api/">compsapi-com Health API</a> — OpenAPI</li>
+  <li><a href="https://apis.io/apis/compsapi-com/compsapi-com-sold-api/">compsapi-com Sold API</a> — JSONSchema, OpenAPI</li>
+  <li><a href="https://apis.io/apis/compsapi-com/compsapi-com-usage-api/">compsapi-com Usage API</a> — OpenAPI</li>
+</ul>
+
+<h3>How the file drives the Kin Score</h3>
+<p>66 checks in rubric 0.42.1 read this file. 28 are earned, 3 partly, and 35 are not.</p>
+<table class="table">
+  <thead><tr><th>Check</th><th>Points</th><th>What it reads</th></tr></thead>
+  <tbody>
+    <tr><th colspan="3">Discoverability — 41 of 43 points</th></tr>
+    <tr><td>Publishes an apis.yml index</td><td>10 / 10</td><td><code>source_filename == &quot;apis.yml&quot;</code></td></tr>
+    <tr><td>Base URL on every API</td><td>5 / 5</td><td><code>every api has baseURL and no baseURL contains &quot;localhost&quot;</code></td></tr>
+    <tr><td>Human URL on every API</td><td>5 / 5</td><td><code>every api has humanURL</code></td></tr>
+    <tr><td>Substantive description</td><td>5 / 5</td><td><code>len(description) &gt;= 200</code></td></tr>
+    <tr><td>Tagged for discovery</td><td>5 / 5</td><td><code>len(tags) &gt;= 5</code></td></tr>
+    <tr><td>Self-hosts the APIs.json index</td><td>4 / 4</td><td><code>an APIs.json index is served from the provider&#x27;s own host: a parsing document at /apis.json or /.well-known/apis.json, probe-verified behind a negative control (0.29.0, roadmap#1172)</code></td></tr>
+    <tr><td>Named maintainer</td><td>3 / 3</td><td><code>maintainers[0].email is set</code></td></tr>
+    <tr><td>Created and modified dates</td><td>2 / 2</td><td><code>created and modified both ISO dates</code></td></tr>
+    <tr><td>Provider image</td><td>2 / 2</td><td><code>image is set</code></td></tr>
+    <tr><th colspan="3">Contract governance — 1.2 of 5 points</th></tr>
+    <tr><td>Publishes a vocabulary</td><td>1.2 / 5</td><td><code>common[].type includes &quot;Vocabulary&quot;</code></td></tr>
+    <tr><th colspan="3">Operational transparency — 12 of 28 points</th></tr>
+    <tr><td>Change log</td><td>6 / 6</td><td><code>common[].type includes &quot;ChangeLog&quot; (alias-aware)</code></td></tr>
+    <tr><td>Status page</td><td>6 / 6</td><td><code>common[].type includes &quot;StatusPage&quot;</code></td></tr>
+    <tr><th colspan="3">Developer ergonomics — 16.7 of 43 points</th></tr>
+    <tr><td>Authentication documented</td><td>5 / 5</td><td><code>common[].type includes &quot;Authentication&quot;</code></td></tr>
+    <tr><td>Documentation</td><td>4 / 4</td><td><code>common[].type includes &quot;Documentation&quot;</code></td></tr>
+    <tr><td>Agent Skill</td><td>2.7 / 3</td><td><code>common[].type includes &quot;AgentSkill&quot;, graded by who authored it</code></td></tr>
+    <tr><td>Developer portal</td><td>2 / 4</td><td><code>common[].type includes &quot;DeveloperPortal&quot; (alias-aware)</code></td></tr>
+    <tr><td>Support channel</td><td>2 / 2</td><td><code>common[].type includes &quot;Support&quot; or &quot;HelpCenter&quot; or &quot;Community&quot;</code></td></tr>
+    <tr><td>Blog</td><td>1 / 1</td><td><code>common[].type includes &quot;Blog&quot;</code></td></tr>
+    <tr><th colspan="3">Access clarity — 20 of 28 points</th></tr>
+    <tr><td>Self-service sign-up</td><td>5 / 5</td><td><code>common[].type includes &quot;SignUp&quot; or &quot;Login&quot;</code></td></tr>
+    <tr><td>Privacy policy</td><td>4 / 4</td><td><code>common[].type includes &quot;PrivacyPolicy&quot; (alias-aware)</code></td></tr>
+    <tr><td>Terms of service</td><td>4 / 4</td><td><code>common[].type includes &quot;TermsOfService&quot; (alias-aware)</code></td></tr>
+    <tr><td>Data processing as data</td><td>2 / 2</td><td><code>common[].type includes &quot;DataProcessing&quot;</code></td></tr>
+    <tr><td>Terms as data</td><td>2 / 2</td><td><code>common[].type includes &quot;UsageTerms&quot;</code></td></tr>
+    <tr><td>AI usage preferences as data</td><td>1 / 1</td><td><code>common[].type includes &quot;AIPreferences&quot;</code></td></tr>
+    <tr><td>Data license as data</td><td>1 / 1</td><td><code>common[].type includes &quot;DataLicense&quot;</code></td></tr>
+    <tr><td>Eligibility as data</td><td>1 / 1</td><td><code>common[].type includes &quot;Eligibility&quot;</code></td></tr>
+    <tr><th colspan="3">Regulatory — 19 of 94 points</th></tr>
+    <tr><td>Authentication model documented</td><td>6 / 6</td><td><code>common[].type includes &quot;Authentication&quot; or &quot;OpenIDConnect&quot;</code></td></tr>
+    <tr><td>Data-standard conformance</td><td>5 / 5</td><td><code>implements a recognized data standard — common[].type includes &quot;Standard&quot;/&quot;Conformance&quot;, or a Vocabulary/JSON-LD context is published</code></td></tr>
+    <tr><td>Privacy policy (data handling)</td><td>4 / 4</td><td><code>common[].type includes &quot;PrivacyPolicy&quot;</code></td></tr>
+    <tr><td>Terms of service (legal basis)</td><td>4 / 4</td><td><code>common[].type includes &quot;TermsOfService&quot;</code></td></tr>
+    <tr><th colspan="3">Agent readiness — 8 of 8 points</th></tr>
+    <tr><td>Stable Error Semantics</td><td>8 / 8</td><td><code>OpenAPI $refs a shared error schema across 4xx/5xx responses (verified), else common[].type includes ErrorCatalog / ErrorCodes / DeclineCodes</code></td></tr>
+  </tbody>
+</table>
+<h3>What the file does not say yet</h3>
+<p>135.1 more points depend on entries this file does not have. A missing pointer means the file does not link to it. It does not mean compsapi-com has not published it.</p>
+<ul>
+  <li><strong>Consent-scoped authorization</strong> (10 pts) — <code>common[].type includes &quot;OAuthScopes&quot; OR a scopes artifact is present</code></li>
+  <li><strong>Security posture published</strong> (6 pts) — <code>common[].type includes &quot;Security&quot;, &quot;VulnerabilityDisclosure&quot; or &quot;SecurityTxt&quot; (0.28: DomainSecurity, our own probe, no longer counts; its values are graded by reg_domain_security_posture from 0.41.0)</code></li>
+  <li><strong>Vulnerability disclosure program</strong> (6 pts) — <code>common[].type includes &quot;VulnerabilityDisclosure&quot;</code></li>
+  <li><strong>Compliance / certification disclosure</strong> (5 pts) — <code>common[].type includes &quot;Compliance&quot; or &quot;TrustCenter&quot; or &quot;Trust&quot;</code></li>
+  <li><strong>Getting started guide</strong> (5 pts) — <code>common[].type includes &quot;GettingStarted&quot; or &quot;Quickstart&quot;</code></li>
+  <li><strong>Accessibility conformance report</strong> (4 pts) — <code>common[].type includes &quot;AccessibilityConformance&quot;</code></li>
+  <li><strong>Age assurance</strong> (4 pts) — <code>common[].type includes &quot;AgeAssurance&quot;</code></li>
+  <li><strong>Command-line interface</strong> (4 pts) — <code>common[].type includes &quot;CLI&quot;, or (0.33.0) a cli/ capture whose method is not none/derived</code></li>
+  <li><strong>Data residency statement</strong> (4 pts) — <code>common[].type includes &quot;DataResidency&quot;</code></li>
+  <li><strong>Data-subject request route</strong> (4 pts) — <code>common[].type includes &quot;DataSubjectRequest&quot;</code></li>
+  <li><strong>Declared support lifetime</strong> (4 pts) — <code>common[].type includes &quot;SupportLifetime&quot;</code></li>
+  <li><strong>Exit assistance / switching terms</strong> (4 pts) — <code>common[].type includes &quot;ExitAssistance&quot;</code></li>
+  <li><strong>Global Privacy Control honoured</strong> (4 pts) — <code>common[].type includes &quot;GlobalPrivacyControl&quot;</code></li>
+  <li><strong>Incident notification commitment</strong> (4 pts) — <code>common[].type includes &quot;IncidentNotification&quot;</code></li>
+  <li><strong>Notice-and-action mechanism</strong> (4 pts) — <code>common[].type includes &quot;NoticeAndAction&quot;</code></li>
+  <li><strong>Published example corpus</strong> (4 pts) — <code>common[].type includes &quot;Examples&quot; (alias-aware: CodeExamples, Samples, CodeSamples, Demos)</code></li>
+  <li><strong>Security disclosure</strong> (4 pts) — <code>common[].type includes &quot;Security&quot; (alias-aware)</code></li>
+  <li><strong>Software bill of materials</strong> (4 pts) — <code>common[].type includes &quot;SBOM&quot;</code></li>
+  <li><strong>Subprocessor list</strong> (4 pts) — <code>common[].type includes &quot;Subprocessors&quot;</code></li>
+  <li><strong>Three or more SDKs</strong> (4 pts) — <code>count(common[].type == &quot;SDK&quot; alias-aware) &gt;= 3</code></li>
+  <li><strong>Transparency report</strong> (4 pts) — <code>common[].type includes &quot;TransparencyReport&quot;</code></li>
+  <li><strong>API reference</strong> (3 pts) — <code>common[].type includes &quot;APIReference&quot; (alias-aware)</code></li>
+  <li><strong>At least one SDK</strong> (3 pts) — <code>count(common[].type == &quot;SDK&quot; alias-aware) &gt;= 1</code></li>
+  <li><strong>Compliance published</strong> (3 pts) — <code>common[].type includes &quot;Compliance&quot;</code></li>
+  <li><strong>Console or sandbox</strong> (3 pts) — <code>common[].type includes &quot;Console&quot; or &quot;Sandbox&quot; or &quot;Playground&quot;</code></li>
+  <li><strong>Deprecation policy</strong> (3 pts) — <code>common[].type includes &quot;Deprecation&quot; (alias-aware)</code></li>
+  <li><strong>Trust center</strong> (3 pts) — <code>common[].type includes &quot;TrustCenter&quot; or &quot;Trust&quot;</code></li>
+  <li><strong>Webhooks advertised</strong> (3 pts) — <code>common[].type includes &quot;Webhooks&quot;</code></li>
+  <li><strong>Compliance attestations as data</strong> (2 pts) — <code>common[].type includes &quot;Attestations&quot;</code></li>
+  <li><strong>Deprecation policy as data</strong> (2 pts) — <code>common[].type includes &quot;DeprecationSchedule&quot;</code></li>
+  <li><strong>GitHub organization</strong> (2 pts) — <code>common[].type includes &quot;GitHubOrganization&quot; or &quot;GitHubRepository&quot; (alias-aware)</code></li>
+  <li><strong>Postman collection</strong> (2 pts) — <code>common[].type includes &quot;Postman&quot; (alias-aware), graded by who authored it</code></li>
+  <li><strong>Public roadmap</strong> (2 pts) — <code>common[].type includes &quot;RoadMap&quot; or &quot;Roadmap&quot;</code></li>
+  <li><strong>Leadership page</strong> (1 pt) — <code>common[].type includes Leadership, LeadershipTeam, Management or ExecutiveTeam</code></li>
+  <li><strong>Newsroom</strong> (1 pt) — <code>common[].type includes Newsroom, PressReleases, Press or News</code></li>
+</ul>
+
+<h3>Who keeps this file</h3>
+<p>compsapi-com hosts its own APIs.json, and APIs.io indexes that copy. The file is the provider describing itself.</p>
+<p>See the full rating on the <a href="https://apis.io/providers/compsapi-com/">compsapi-com profile</a>, and how every check is scored at <a href="https://apis.io/rating/">apis.io/rating</a>.</p>
