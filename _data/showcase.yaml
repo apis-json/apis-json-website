@@ -4752,3 +4752,14 @@
   api_count: 3
   spec_version: '0.25'
   added: '2026-12-18'
+
+- view_sort: N-xanguard
+  name: Xanguard
+  identifier: xanguard
+  url: https://xanguard.tech/.well-known/apis.json
+  description: Real-time Twitter/X WebSocket and REST API for tweets, deleted posts, follow events, profile updates, image OCR, and drop-in twitterapi.io compatibility
+  image: /images/showcase/xanguard.png
+  status: live
+  verified: '2026-12-30'
+  api_count: 1
+  spec_version: '0.26'
