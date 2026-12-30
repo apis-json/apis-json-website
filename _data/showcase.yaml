@@ -4641,6 +4641,20 @@
   verified: '2026-12-30'
   api_count: 1
   spec_version: '0.23'
+- view_sort: N-xanguard
+  name: Xanguard
+  identifier: xanguard
+  url: https://xanguard.tech/.well-known/apis.json
+  description: Real-time Twitter/X data over WebSocket and REST
+  image: /images/showcase/xanguard.png
+  status: live
+  verified: '2026-12-30'
+  api_count: 1
+  spec_version: '0.26'
+  also_at: https://xanguard.tech/apis.json
+  source: apis-json/apis-json-website#15
+  found_by: submission
+  added: '2026-12-30'
 - view_sort: N-xquik
   name: Xquik
   identifier: xquik
@@ -4752,14 +4766,3 @@
   api_count: 3
   spec_version: '0.25'
   added: '2026-12-18'
-
-- view_sort: N-xanguard
-  name: Xanguard
-  identifier: xanguard
-  url: https://xanguard.tech/.well-known/apis.json
-  description: Real-time Twitter/X WebSocket and REST API for tweets, deleted posts, follow events, profile updates, image OCR, and drop-in twitterapi.io compatibility
-  image: /images/showcase/xanguard.png
-  status: live
-  verified: '2026-12-30'
-  api_count: 1
-  spec_version: '0.26'
