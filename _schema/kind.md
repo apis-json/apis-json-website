@@ -1,8 +1,8 @@
 ---
 name: Kind
-description: Classifies the entity the APIs.json document is about, separately from the document `type`. Conventional lowercase values include `company`, `opensource`, `government`, `topic`, `standard`, `protocol`, and `non-profit`. Replaces the prior `x-type` / `xType` vendor extensions; new files should use `kind`.
+description: 'What the collection covers: provider (one organization''s APIs), topic, standard, contract or protocol. The values company, government and organization are deprecated in favour of publisherType but remain valid; opensource is withdrawn (use deliveryModel.open_source). Narrowed in 0.27.'
 image: /images/schema.png
-url: #
+url: '#'
 tags:
-  - Optional
+- Optional
 ---

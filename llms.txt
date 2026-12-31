@@ -4,12 +4,12 @@ permalink: /llms.txt
 ---
 # APIs.json
 
-> APIs.json is an open, machine-readable format for indexing the APIs an organization offers. One JSON or YAML document, served at /.well-known/apis.json on the organization's own domain, lists its APIs and points to their contracts, documentation, pricing, terms, status and support. The current version is 0.26.
+> APIs.json is an open, machine-readable format for indexing the APIs an organization offers. One JSON or YAML document, served at /.well-known/apis.json on the organization's own domain, lists its APIs and points to their contracts, documentation, pricing, terms, status and support. The current version is 0.27.
 
 ## Specification
 
-- [APIs.json 0.26 specification](https://apisjson.org/format/apisjson_0.26.txt): the full text, plain text
-- [APIs.json 0.26 JSON Schema](https://apisjson.org/format/schema_0.26.yml): validates a document
+- [APIs.json 0.26 specification](https://apisjson.org/format/apisjson_0.27.txt): the full text, plain text
+- [APIs.json 0.26 JSON Schema](https://apisjson.org/format/schema_0.27.yml): validates a document
 - [Reserved words](https://apisjson.org/format/reservedwords): the property type vocabulary
 - [About APIs.json](https://apisjson.org/about/): what it is, how it works, how it is maintained
 

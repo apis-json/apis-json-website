@@ -1,0 +1,42 @@
+---
+layout: post
+title: "What's New in APIs.json 0.27"
+date: 2026-12-30
+tags:
+  - specification
+  - 0.27
+image: /images/whats-new-in-apis-json-027.png
+---
+
+<p>APIs.json 0.27 is about saying things once, in the right place. It separates who publishes an index from what the index covers, fixes a mistake that has sat in the specification text since at least 0.16, and gives names to the property types independent publishers are already using.</p>
+
+<p>Under 0.26, <strong>222 of the 345 self-hosted indexes</strong> on the <a href="/">showcase</a> validated in full. Under 0.27, <strong>245 do</strong>.</p>
+
+<h3>A mistake in the text, followed faithfully</h3>
+
+<p>Section 3.3 defined an API's two URL fields as <code>humanUrl</code> and <code>baseUrl</code>. The JSON Schema and every example in the specification spelled them <code>humanURL</code> and <code>baseURL</code>. Seventeen of the 345 self-hosted indexes, Bump.sh's among them, did exactly what the text said. Their files still validated, because the specification allows keys it does not define, and so nothing told them. A consumer reading <code>humanURL</code> found no URL for any of their APIs.</p>
+
+<p>0.27 prints the names the schema always used. The lowercase spellings stay valid as deprecated alternates, and a consumer should read them when the canonical name is absent. The publishers who followed the text are not penalized for it.</p>
+
+<h3>Who publishes, and what it covers</h3>
+
+<p>The <code>kind</code> field had been answering three questions at once: who publishes the index (<code>company</code>, <code>government</code>), how the APIs are licensed (<code>opensource</code>), and what the index covers (<code>topic</code>, <code>standard</code>, <code>contract</code>). <a href="https://github.com/apis-json/api-json/issues/139" target="_blank" rel="noopener">A proposal from @erwinkramer</a> pointed out the overlap, which 0.26 had sharpened by adding <code>deliveryModel.open_source</code>.</p>
+
+<ul>
+  <li><strong><code>publisherType</code></strong> is new. It names the legal or governing structure behind a file: <code>company</code>, <code>government</code>, <code>non-profit</code>, <code>community</code> or <code>individual</code>.</li>
+  <li><strong><code>kind</code></strong> now says only what an index covers: <code>provider</code>, <code>topic</code>, <code>standard</code>, <code>contract</code> or <code>protocol</code>. The publisher values still validate but are deprecated, and <code>opensource</code> is withdrawn.</li>
+</ul>
+
+<p>This site's own index now reads <code>kind: standard</code> and <code>publisherType: community</code>.</p>
+
+<h3>Machine-readable pricing</h3>
+
+<p><code>Pricing</code> stays the page a person reads. A machine-readable plans document, the tiers, limits and prices an agent can compare, belongs under <code>Plans</code>, and 0.27 recommends the <a href="https://github.com/api-commons/plans" target="_blank" rel="noopener">API Commons Plans</a> schema for it.</p>
+
+<h3>New words, by measured use</h3>
+
+<p>Three property types, each used by several self-hosted publishers: <code>Governance</code> for an API governance programme, <code>Methodology</code> for how a data or rating product is made, and <code>MCPDocumentation</code> for the documentation of an MCP server, separate from the server itself. Twelve more spellings now validate beside their canonical names, among them <code>OAuth</code> for Authentication, <code>Onboarding</code> for APIOnboarding, <code>A2AEndpoint</code> for A2A and <code>LlmsFullText</code> for LLMsFullTxt. Every name is on the <a href="/format/reservedwords">reserved words</a> page.</p>
+
+<p>Indexes maintained by APIs.io carry some fields of its own, such as <code>features</code>, <code>useCases</code> and <code>tags_raw</code>. Those are not part of the specification, and they are now documented on <a href="/extensions/">APIs.io extensions</a>.</p>
+
+<p>Read the <a href="https://apisjson.org/format/apisjson_0.27.txt" target="_blank">0.27 specification</a> or the <a href="https://apisjson.org/format/schema_0.27.yml" target="_blank">schema</a>, see <a href="https://github.com/apis-json/diff/compare/v0.26...v0.27" target="_blank" rel="noopener">what changed since 0.26</a>, and follow the discussion in <a href="https://github.com/apis-json/api-json/pull/141" target="_blank" rel="noopener">pull request #141</a>.</p>

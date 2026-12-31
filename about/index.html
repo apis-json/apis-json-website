@@ -26,7 +26,7 @@ description: What APIs.json is, how it works, where it came from, and how the sp
   <div class="facts">
     <div class="fact"><strong>{{ site.data.showcase | where: "status", "live" | size }}</strong>providers publish one</div>
     <div class="fact"><strong>{{ api_total }}</strong>APIs indexed by them</div>
-    <div class="fact"><strong>0.26</strong>current version</div>
+    <div class="fact"><strong>0.27</strong>current version</div>
     <div class="fact"><strong>2014</strong>first published</div>
   </div>
 </div>
@@ -39,7 +39,7 @@ description: What APIs.json is, how it works, where it came from, and how the sp
   <h2>How it works</h2>
   <p>A provider publishes a JSON or YAML document at <code>/.well-known/apis.json</code>, a well-known URI defined under <a href="https://www.rfc-editor.org/rfc/rfc8615" target="_blank" rel="noopener">RFC 8615</a>. The root path <code>/apis.json</code> also works. The document names the organization and lists its APIs. Each API carries a base URL, a human URL and a list of <strong>properties</strong>, each a typed link:</p>
 <pre>name: Example
-specificationVersion: "0.26"
+specificationVersion: "0.27"
 apis:
   - name: Example API
     baseURL: https://api.example.com
@@ -63,8 +63,8 @@ common:
 
   <h2>Get involved</h2>
   <ul>
-    <li><strong>Publish one.</strong> Serve an APIs.json at <code>/.well-known/apis.json</code> on your domain, validate it against the <a href="/format/schema_0.26.yml">0.26 schema</a>, and <a href="https://github.com/apis-json/apis-json-website/issues/new?title=Add%20our%20APIs.json%20to%20the%20showcase" target="_blank" rel="noopener">tell us</a> so we can add you to the showcase.</li>
+    <li><strong>Publish one.</strong> Serve an APIs.json at <code>/.well-known/apis.json</code> on your domain, validate it against the <a href="/format/schema_0.27.yml">0.26 schema</a>, and <a href="https://github.com/apis-json/apis-json-website/issues/new?title=Add%20our%20APIs.json%20to%20the%20showcase" target="_blank" rel="noopener">tell us</a> so we can add you to the showcase.</li>
     <li><strong>Propose a change.</strong> Open an <a href="https://github.com/apis-json/api-json/issues" target="_blank" rel="noopener">issue</a> or a pull request. Measured evidence that publishers already use something carries the most weight.</li>
-    <li><strong>Read the specification.</strong> The <a href="/format/apisjson_0.26.txt">0.26 text</a>, the <a href="/schema/">schema reference</a> and the <a href="/properties/">property types</a>.</li>
+    <li><strong>Read the specification.</strong> The <a href="/format/apisjson_0.27.txt">0.26 text</a>, the <a href="/schema/">schema reference</a> and the <a href="/properties/">property types</a>.</li>
   </ul>
 </div>
