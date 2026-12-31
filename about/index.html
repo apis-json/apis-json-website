@@ -52,7 +52,7 @@ apis:
 common:
   - type: StatusPage
     url: https://status.example.com</pre>
-  <p>The <code>type</code> of each property comes from a shared vocabulary of <a href="/format/reservedwords">reserved words</a>: OpenAPI, AsyncAPI, Documentation, Pricing, TermsOfService, StatusPage, MCPServer and over two hundred more. A provider can define its own types with an <code>x-</code> prefix. The <code>common</code> list holds properties that apply to every API in the file, and an index can include, overlay or point to other indexes.</p>
+  <p>The <code>type</code> of each property comes from a shared vocabulary of <a href="/format/reservedwords">reserved words</a>: OpenAPI, AsyncAPI, Documentation, Pricing, TermsOfService, StatusPage, MCPServer and over two hundred more. A provider can define its own types with an <code>x-</code> prefix; the fields APIs.io adds are documented on <a href="/extensions/">APIs.io extensions</a>. The <code>common</code> list holds properties that apply to every API in the file, and an index can include, overlay or point to other indexes.</p>
 
   <h2>Where it came from</h2>
   <p>Kin Lane and Steve Willmott created APIs.json and announced it at <a href="/2014/05/20/announcing-apisjson-at-gluecon-2014/">Gluecon in May 2014</a>, as a simple, open answer to API discovery. Over the years since, the vocabulary has grown with what providers actually publish: API contracts at first, then business and operational resources, and now the security, privacy and agent-facing surfaces that matter as more APIs are used by software acting for people.</p>

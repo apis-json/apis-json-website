@@ -1,0 +1,76 @@
+---
+layout: default
+title: APIs.io Extensions
+description: The fields APIs.io writes into the APIs.json indexes it maintains, what each one means, and how a consumer should treat them.
+---
+
+<style>
+  .page-hero { padding: 1.5rem 0 1rem; }
+  .page-hero h1 { font-size: 1.8rem; font-weight: 800; color: #1a1a2e; margin-bottom: 0.5rem; }
+  .page-hero p, .ext-section p { color: #444; font-size: 1rem; max-width: 780px; line-height: 1.75; }
+  .ext-section { max-width: 900px; margin-bottom: 2rem; }
+  .ext-section h2 { font-size: 1.15rem; font-weight: 700; color: #1a1a2e; margin: 1.6rem 0 0.6rem; }
+  .ext-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin: 0.5rem 0 1rem; }
+  .ext-table th, .ext-table td { text-align: left; vertical-align: top; padding: 0.55rem 0.7rem; border-bottom: 1px solid #e3e7ee; }
+  .ext-table th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: #555; }
+  .ext-table td:first-child { white-space: nowrap; }
+  .ext-table code { font-size: 0.88rem; }
+</style>
+
+<div class="page-hero">
+  <h1>APIs.io extensions to APIs.json</h1>
+  <p><a href="https://apis.io" target="_blank" rel="noopener">APIs.io</a> maintains APIs.json indexes for tens of thousands of API providers. Alongside the fields the specification defines, those indexes carry some fields of APIs.io's own. This page says what each one means, so anyone reading an APIs.io index knows what they are looking at.</p>
+  <p>None of these fields affects whether a document is valid. Section 3.9 of the specification allows them, and a consumer that does not recognize one should ignore it.</p>
+</div>
+
+<div class="ext-section">
+  <h2>On the document</h2>
+  <table class="ext-table">
+    <thead><tr><th>Field</th><th>Holds</th></tr></thead>
+    <tbody>
+      <tr><td><code>tags_raw</code></td><td>The tags as first recorded, before APIs.io folded them into its canonical tag vocabulary. <code>tags</code> holds the canonical ones.</td></tr>
+      <tr><td><code>website</code></td><td>The provider's main website, as a URL.</td></tr>
+      <tr><td><code>features</code></td><td>What the provider's APIs do: a list of short names, or of <code>name</code> and <code>description</code> pairs.</td></tr>
+      <tr><td><code>useCases</code></td><td>What people use the APIs for, in the same shape as <code>features</code>.</td></tr>
+      <tr><td><code>solutions</code></td><td>The products or solutions the provider sells around its APIs.</td></tr>
+      <tr><td><code>segments</code></td><td>The market segments the provider serves.</td></tr>
+      <tr><td><code>integrations</code></td><td>Named integrations or partners, as a list of objects with at least a <code>name</code>. Coverage and quality vary by provider.</td></tr>
+      <tr><td><code>generated</code></td><td>Provenance for an index generated from an APIs.io submission: <code>by</code>, <code>model</code>, <code>confidence</code> and <code>at</code>.</td></tr>
+      <tr><td><code>x-enrichment</code></td><td>The last time APIs.io profiled the provider: <code>date</code>, <code>status</code>, <code>artifacts_added</code>, and the pipeline version that ran.</td></tr>
+      <tr><td><code>x-coverage</code></td><td>A recorded absence. When APIs.io looked for something and did not find it, such as a machine-readable contract, this says what was checked (<code>state</code>, <code>reason</code>, <code>detail</code>, <code>evidence</code>, <code>checked</code>), so the next pass does not search again.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>On an API</h2>
+  <table class="ext-table">
+    <thead><tr><th>Field</th><th>Holds</th></tr></thead>
+    <tbody>
+      <tr><td><code>tags_raw</code></td><td>The API's tags as first recorded, as on the document.</td></tr>
+      <tr><td><code>features</code>, <code>useCases</code></td><td>The same as on the document, for one API.</td></tr>
+      <tr><td><code>baseurl_source</code></td><td><code>contract</code> when <code>baseURL</code> was taken from the API's own contract, such as an OpenAPI <code>servers</code> entry. When it is absent, the base URL was declared.</td></tr>
+      <tr><td><code>endpointsModeled</code></td><td><code>true</code> when the API's operations were modeled from its documentation, because the provider publishes no machine-readable contract. Treat such a contract as a description, not the provider's own.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Property types</h2>
+  <p>APIs.io points at artifacts only it writes with <code>X-</code> property types. They are valid extension types under section 3.9.</p>
+  <table class="ext-table">
+    <thead><tr><th>Type</th><th>Points to</th></tr></thead>
+    <tbody>
+      <tr><td><code>X-Hosts</code></td><td>The hosts an API is served from, with what each one answers.</td></tr>
+      <tr><td><code>X-Vendors</code></td><td>The vendors behind a provider's surfaces, such as its docs platform, CDN or gateway.</td></tr>
+      <tr><td><code>X-VendorFacets</code></td><td>Facets derived from those vendors.</td></tr>
+      <tr><td><code>X-IntegrationEdges</code></td><td>Who the provider integrates with, as typed evidence.</td></tr>
+      <tr><td><code>X-ToolCrosswalk</code></td><td>A mapping from each MCP tool or GraphQL field to the OpenAPI operations behind it.</td></tr>
+      <tr><td><code>X-CapabilityMap</code></td><td>The provider's business capabilities, linked to the operations that deliver them.</td></tr>
+      <tr><td><code>X-MCPServerCandidate</code></td><td>A derived set of MCP tools for a provider that runs no MCP server. It is a candidate, not a server.</td></tr>
+      <tr><td><code>X-SecondaryMarket</code>, <code>X-SecondaryMarketListing</code></td><td>A listing for the company on a secondary-market venue.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>On a property</h2>
+  <p>The reserved types <code>Features</code>, <code>UseCases</code>, <code>Solutions</code> and <code>Integrations</code> sometimes carry their content inline as <code>data</code> rather than linking to it with <code>url</code>, which the specification allows. Provenance on such a property is prefixed: <code>x-sources</code> lists where the content came from, and <code>x-updated</code> says when it was gathered. On any property, <code>x-evidence-url</code>, <code>x-method</code>, <code>x-status</code> and <code>x-source</code> record how APIs.io confirmed the link.</p>
+
+  <h2>Reading them</h2>
+  <p>A consumer can rely on the fields the specification defines and ignore everything on this page. A consumer that wants APIs.io's view of a provider, such as its features, its vendors or what it does not publish, can read these fields in the meanings above. Each provider's APIs.json index is at <code>https://artifacts.apis.io/&lt;provider&gt;/apis.yml</code>, linked from its <a href="https://apis.io/providers/" target="_blank" rel="noopener">APIs.io provider page</a>.</p>
+</div>
